@@ -120,8 +120,6 @@ names differ, update this section accordingly.
 
 ### 1. Clone the repository
 
-Replace `Alaahassab` with the GitHub account name that owns the
-repository:
 
 ``` bash
 git clone https://github.com/Alaahassab/Image-Segmentation-Using-Advanced-Edge-Detection.git
@@ -133,7 +131,7 @@ git clone https://github.com/Alaahassab/Image-Segmentation-Using-Advanced-Edge-D
 cd Image-Segmentation-Using-Advanced-Edge-Detection
 ```
 
-### 3. (Recommended) Create and activate a virtual environment
+### 3. Create and activate a virtual environment
 
 **Windows:**
 
